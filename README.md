@@ -5,6 +5,7 @@
 Sebastian Larsen · Yudane, Fukuoka, Japan · ORCID: [0009-0008-9711-9556](https://orcid.org/0009-0008-9711-9556)
 
 Preprint: [medRxiv MEDRXIV/2026/349072](https://www.medrxiv.org/content/MEDRXIV/2026/349072)
+Archive: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19186235.svg)](https://doi.org/10.5281/zenodo.19186235)
 License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ---
@@ -59,4 +60,6 @@ print(result)
 Larsen, S. (2026). A Cross-National Termite Damage Probability Model for
 Wooden Residential Buildings in Fukuoka Prefecture. medRxiv.
 https://doi.org/10.1101/MEDRXIV/2026/349072
+
+Code archive: https://doi.org/10.5281/zenodo.19186235
 ```
